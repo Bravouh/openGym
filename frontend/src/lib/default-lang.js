@@ -15,6 +15,7 @@
 // device, pulled by the other, re-derived there and pushed back, round after round. `lang` is
 // only written when someone picks one in Settings, which also clears the mark.
 import { LANGS } from './i18n-core.js'
+import { PERSONAL } from './demo.js'
 
 const KEYS = Object.keys(LANGS)
 
@@ -76,7 +77,8 @@ export function effectiveLang(S, config, navLangs = browserLangs()) {
   let cfg = config
   if (!cfg) {
     const seen = cachedDefaultLang()
-    if (seen === null) return own
+    // The personal static build has no server and so no config, ever: go by the browser.
+    if (seen === null && !PERSONAL) return own
     cfg = { default_lang: seen }
   }
   return autoLang(S, cfg, navLangs) || own
