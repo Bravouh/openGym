@@ -77,9 +77,10 @@ export function effectiveLang(S, config, navLangs = browserLangs()) {
   let cfg = config
   if (!cfg) {
     const seen = cachedDefaultLang()
-    // The personal static build has no server and so no config, ever: go by the browser.
+    // The personal static build has no server and so no config, ever: its build-time default
+    // (VITE_DEFAULT_LANG) stands in for the instance's, then the browser's language.
     if (seen === null && !PERSONAL) return own
-    cfg = { default_lang: seen }
+    cfg = { default_lang: seen === null ? (import.meta.env.VITE_DEFAULT_LANG || null) : seen }
   }
   return autoLang(S, cfg, navLangs) || own
 }
