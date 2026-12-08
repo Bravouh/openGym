@@ -6063,4 +6063,7 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "É teu. Escolhe-o na app do telemóvel: Definições, Aspeto e Início, Ícone da app.",
   "Yours. Settings, Look & Home, App icon.": "É teu. Definições, Aspeto e Início, Ícone da app.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "O openGym tem uma irmã mais nova. Comida, suplementos e peso, no teu próprio servidor como o openGym, sem anúncios e sem ninguém a espreitar. Está em beta privada, e chegaste cedo.",
+  "Half marathon under 2 hours": "Half marathon under 2 hours",
+  "Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.": "Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.",
+  "based on openGym": "based on openGym",
 }

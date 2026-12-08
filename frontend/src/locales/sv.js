@@ -6110,4 +6110,7 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Den är din. Välj den i appen på telefonen: Inställningar, Utseende och Hem, Appikon.",
   "Yours. Settings, Look & Home, App icon.": "Den är din. Inställningar, Utseende och Hem, Appikon.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym har fått en lillasyster. Mat, kosttillskott och kroppsvikt, på din egen server precis som openGym, utan reklam och utan att någon läser med. Den är i privat beta, och du är tidigt ute.",
+  "Half marathon under 2 hours": "Half marathon under 2 hours",
+  "Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.": "Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.",
+  "based on openGym": "based on openGym",
 }

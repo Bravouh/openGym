@@ -274,7 +274,8 @@ const PLAN_COPY = {
   'home-bw': () => ({ name: t('No equipment'), about: t('Your body and the floor. A table for rows, that’s it.') }),
   dumbbells: () => ({ name: t('Dumbbells only'), about: t('One pair of dumbbells, no bench needed.') }),
   bands: () => ({ name: t('Resistance bands'), about: t('A set of bands and a door to anchor them.') }),
-  hotel: () => ({ name: t('Hotel room'), about: t('Twenty-five minutes between the bed and the desk chair.') })
+  hotel: () => ({ name: t('Hotel room'), about: t('Twenty-five minutes between the bed and the desk chair.') }),
+  'half-sub2': () => ({ name: t('Half marathon under 2 hours'), about: t('Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.') })
 }
 
 // Adds the plan's routines (reusing one you already have under the same name) and puts them on

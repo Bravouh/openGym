@@ -6029,4 +6029,7 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "مال توست. در برنامهٔ گوشی‌ات انتخابش کن: تنظیمات، ظاهر و خانه، نماد برنامه.",
   "Yours. Settings, Look & Home, App icon.": "مال توست. تنظیمات، ظاهر و خانه، نماد برنامه.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym یک خواهر کوچک دارد. غذا، مکمل‌ها و وزن بدن، روی سرور خودت مثل openGym، بدون تبلیغ و بدون اینکه کسی سرک بکشد. در بتای خصوصی است و تو زود آمده‌ای.",
+  "Half marathon under 2 hours": "Half marathon under 2 hours",
+  "Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.": "Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.",
+  "based on openGym": "based on openGym",
 }

@@ -6142,4 +6142,7 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "এটা আপনার। ফোনের অ্যাপে বেছে নিন: সেটিংস, চেহারা ও হোম, অ্যাপ আইকন।",
   "Yours. Settings, Look & Home, App icon.": "এটা আপনার। সেটিংস, চেহারা ও হোম, অ্যাপ আইকন।",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym-এর একটি ছোট বোন আছে। খাবার, সাপ্লিমেন্ট আর শরীরের ওজন, openGym-এর মতোই আপনার নিজের সার্ভারে, বিজ্ঞাপন ছাড়া, কেউ উঁকি দেয় না। এটি প্রাইভেট বেটায় আছে, আর আপনি আগেভাগে এসেছেন।",
+  "Half marathon under 2 hours": "Half marathon under 2 hours",
+  "Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.": "Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.",
+  "based on openGym": "based on openGym",
 }

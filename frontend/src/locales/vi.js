@@ -6029,4 +6029,7 @@ export default {
   "Yours. Pick it in the app on your phone: Settings, Look & Home, App icon.": "Của bạn. Chọn nó trong ứng dụng trên điện thoại: Cài đặt, Giao diện & Trang chủ, Biểu tượng ứng dụng.",
   "Yours. Settings, Look & Home, App icon.": "Của bạn. Cài đặt, Giao diện & Trang chủ, Biểu tượng ứng dụng.",
   "openGym has a little sister. Food, supplements and body weight, on your own server like openGym, no ads, nobody reading along. It is in private beta, and you are early.": "openGym có một cô em gái. Ăn uống, thực phẩm bổ sung và cân nặng, trên máy chủ của riêng bạn như openGym, không quảng cáo và không ai nhòm ngó. Đang trong bản beta riêng, và bạn đến sớm đấy.",
+  "Half marathon under 2 hours": "Bán marathon 21 km dưới 2 giờ",
+  "Intervals, tempo and a long run, plus two leg and core sessions. Add 10 minutes to the long run each week up to 2 hours, then ease off in race week.": "Chạy biến tốc, tempo và chạy dài, thêm hai buổi gym chân & core. Mỗi tuần tăng buổi chạy dài 10 phút cho tới 2 giờ, tuần thi đấu thì giảm tải.",
+  "based on openGym": "dựa trên openGym",
 };

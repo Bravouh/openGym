@@ -2,7 +2,8 @@
  * the Coach's routines library (core/routine-library.js), so both offer exactly the same plans.
  *
  * A routine is [key, name, glyph, [[exerciseId, sets, reps], …]]; a timed exercise (a plank, a
- * hang) is [exerciseId, sets, seconds, 'time'] (#964). The key is what a plan's schedule points
+ * hang) is [exerciseId, sets, seconds, 'time'] (#964); a run is [exerciseId, sets, minutes, 'cardio',
+ * km/h, rest seconds between sets]. The key is what a plan's schedule points
  * at, so a weekday never depends on the position of a routine in the array. Names stay canonical
  * English: they become ordinary user routines, which are not translated. */
 const PPL = [
@@ -48,6 +49,17 @@ const HOTEL = [
   ['hotel', 'Hotel room', 'figureStrength', [['0662', 3, 12], ['1197', 3, 20], ['3387', 3, 10], ['0781', 3, 10], ['2471', 3, 15], ['0463', 3, 45, 'time']]]
 ]
 
+// Half marathon under 2 hours (Gym & Run fork). Race pace is 5:41/km, about 10.6 km/h: intervals
+// run faster than it, the tempo a little faster, the long run easy. A fixed week can't grow, so the
+// long run's +10 minutes a week is the runner's own step (the chooser says so).
+const HALF_SUB2 = [
+  ['hm-gym-a', 'Gym A · Chân & core', 'legs', [['0043', 3, 8], ['0085', 3, 8], ['0410', 3, 10], ['0605', 3, 15], ['0463', 3, 45, 'time']]],
+  ['hm-interval', 'Chạy biến tốc 6×4′', 'figureRun', [['0685', 1, 12, 'cardio', 8.5], ['0685', 6, 4, 'cardio', 11.5, 120], ['0685', 1, 10, 'cardio', 8]]],
+  ['hm-tempo', 'Chạy tempo 2×15′', 'figureRun', [['0685', 1, 10, 'cardio', 8.5], ['0685', 2, 15, 'cardio', 10.8, 180], ['0685', 1, 10, 'cardio', 8]]],
+  ['hm-gym-b', 'Gym B · Một chân & hông', 'legs', [['0431', 3, 10], ['1060', 3, 10], ['1460', 2, 20], ['1373', 3, 20], ['0715', 3, 30, 'time'], ['0276', 3, 10]]],
+  ['hm-long', 'Chạy dài', 'figureRun', [['0685', 1, 75, 'cardio', 9.5]]]
+]
+
 // [weekday, routineKey] — weekday is a DAYN index, so 1 is Monday. Fixed weeks only: every
 // plan repeats the same seven days, which is all the weekly plan model can represent.
 export const STARTER_PLANS = {
@@ -58,7 +70,8 @@ export const STARTER_PLANS = {
   'home-bw': { routines: HOME_BW, schedule: [[1, 'home-a'], [3, 'home-b'], [5, 'home-a']] },
   dumbbells: { routines: DUMBBELLS, schedule: [[1, 'db-a'], [3, 'db-b'], [5, 'db-a']] },
   bands: { routines: BANDS, schedule: [[1, 'band-a'], [3, 'band-b'], [5, 'band-a']] },
-  hotel: { routines: HOTEL, schedule: [[2, 'hotel'], [4, 'hotel']] }
+  hotel: { routines: HOTEL, schedule: [[2, 'hotel'], [4, 'hotel']] },
+  'half-sub2': { routines: HALF_SUB2, schedule: [[1, 'hm-gym-a'], [2, 'hm-interval'], [4, 'hm-tempo'], [5, 'hm-gym-b'], [0, 'hm-long']] }
 }
 // What a plan needs, for the chooser's "Away from the gym" group (sheets.jsx StarterPlanChooser).
 export const AWAY_PLANS = ['home-bw', 'dumbbells', 'bands', 'hotel']

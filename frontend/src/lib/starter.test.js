@@ -33,13 +33,25 @@ const APPROVED = {
 const shape = r => r.ex.map(e => [e.id, e.sets, e.reps])
 
 describe('starter plan catalog', () => {
-  it('offers exactly the eight plans, with the day count read off the schedule', () => {
+  it('offers exactly the nine plans, with the day count read off the schedule', () => {
     expect(starterPlanOptions()).toEqual([
       { id: 'ppl', days: 3 }, { id: 'upper-lower', days: 4 },
       { id: 'full-body', days: 3 }, { id: '5x5', days: 3 },
       { id: 'home-bw', days: 3 }, { id: 'dumbbells', days: 3 }, { id: 'bands', days: 3 }, { id: 'hotel', days: 2 },
+      { id: 'half-sub2', days: 5 },
     ])
     for (const { id, days } of starterPlanOptions()) expect(starterPlanDays(id)).toHaveLength(days)
+  })
+
+  it('builds the half marathon plan with runs as minutes at a speed', () => {
+    const plan = buildStarterPlan('half-sub2')
+    const byName = Object.fromEntries(plan.routines.map(r => [r.name, r]))
+    const reps = byName['Chạy biến tốc 6×4′'].ex
+    expect(reps.map(e => [e.sets, e.min, e.speed])).toEqual([[1, 12, 8.5], [6, 4, 11.5], [1, 10, 8]])
+    expect(reps[1].restSec).toBe(120)
+    expect(byName['Chạy dài'].ex[0]).toMatchObject({ id: '0685', sets: 1, min: 75, speed: 9.5 })
+    // Sunday (0) is the long run; gym on Monday and Friday.
+    expect(starterPlanDays('half-sub2')).toEqual([1, 2, 4, 5, 0])
   })
 
   it('changes nothing for an unknown plan id', () => {
@@ -145,7 +157,8 @@ describe('fitting a starter plan to equipment', () => {
     for (const eq of [['dumbbell'], ['band'], []]) {
       for (const { id } of starterPlanOptions()) {
         for (const r of buildStarterPlan(id, eq).routines) {
-          const own = r.ex.map(e => e.id)
+          // A run day repeats the run on purpose: warm-up, the repeats, cool-down.
+          const own = r.ex.filter(e => e.min == null).map(e => e.id)
           expect(new Set(own).size).toBe(own.length)
         }
       }

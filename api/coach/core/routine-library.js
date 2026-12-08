@@ -100,7 +100,8 @@ const STARTER_META = {
   'home-bw': { title: 'Bodyweight at home', goal: 'general', level: 'beginner', split: 'full-body' },
   dumbbells: { title: 'Dumbbells only', goal: 'general', level: 'beginner', split: 'full-body' },
   bands: { title: 'Resistance bands', goal: 'general', level: 'beginner', split: 'full-body' },
-  hotel: { title: 'Hotel room', goal: 'general', level: 'beginner', split: 'full-body' }
+  hotel: { title: 'Hotel room', goal: 'general', level: 'beginner', split: 'full-body' },
+  'half-sub2': { title: 'Half marathon under 2 hours', goal: 'endurance', level: 'intermediate', split: 'run' }
 };
 let builtin = null;
 /** The built-in starter plans, in the index format. */
@@ -114,7 +115,7 @@ export function builtinIndex() {
       days: plan.schedule.length,
       duration: 45,
       sessions: plan.routines.map(([, name, , list]) => ({
-        name, exercises: list.map(([id, sets, amount, mode]) => (mode === 'time' ? { id, sets, sec: amount } : { id, sets, reps: amount }))
+        name, exercises: list.map(([id, sets, amount, mode]) => (mode === 'time' ? { id, sets, sec: amount } : mode === 'cardio' ? { id, sets, sec: Math.min(3600, amount * 60) } : { id, sets, reps: amount }))
       })),
       schedule: plan.schedule.map(([day, k]) => [day, keys.indexOf(k)])
     });

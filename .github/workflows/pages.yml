@@ -49,6 +49,7 @@ jobs:
           # This fork: one person's real training, no example data (lib/demo.js PERSONAL)
           VITE_PERSONAL: '1'
           VITE_DEFAULT_LANG: 'vi'
+          VITE_APP_NAME: 'Gym & Run'
       # The 180 px stills and animations from catalogue/media, served next to the demo
       - run: node scripts/catalogue/stage-media.mjs frontend/dist
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0

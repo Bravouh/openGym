@@ -13,5 +13,7 @@ export const DEMO = import.meta.env.VITE_DEMO === '1'
 // Personal build (VITE_DEMO=1 plus VITE_PERSONAL=1): the same browser-only app, for one person's
 // real training on a static host. No example history is seeded and the screens don't call it a demo.
 export const PERSONAL = DEMO && import.meta.env.VITE_PERSONAL === '1'
+// The app's name on screen. A fork names itself at build time (VITE_APP_NAME); openGym otherwise.
+export const APP_NAME = import.meta.env.VITE_APP_NAME || 'openGym'
 export const DEMO_SEEDED = 'gym_demo_seeded_v1'
 export const REPO = 'https://gitlab.com/DuarteSantos8/opengym'

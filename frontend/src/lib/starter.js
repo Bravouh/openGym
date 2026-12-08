@@ -19,7 +19,9 @@ const PLANS = STARTER_PLANS
 const PPL = PLANS.ppl.routines
 
 // One catalogue line as a routine entry: reps by default, seconds when the line says 'time'.
-export function starterEntry([id, sets, amount, mode]) {
+export function starterEntry([id, sets, amount, mode, speed, rest]) {
+  // A run: minutes at a speed in km/h (as speeds are stored), with a rest between repeats.
+  if (mode === 'cardio') return { ...defaultConfig(id, 'cardio'), id, sets, min: amount, speed, ...(rest ? { restSec: rest } : {}) }
   if (mode === 'time') return { ...defaultConfig(id, 'time'), id, sets, sec: amount, weight: 0 }
   return { id, sets, reps: amount, weight: 0 }
 }
